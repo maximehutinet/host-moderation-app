@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="Android">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/AVProVideo.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/exoplayer2-hls.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/exoplayer2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/exoplayer2-smoothstreaming.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/exoplayer2-dash.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/audio360-exo28.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/zip_file.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Assets/Plugins/Android/audio360.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
